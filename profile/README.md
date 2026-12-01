@@ -47,22 +47,22 @@ Keep research in [Obsidian](https://github.com/cavi-ai/companion-for-claude), bu
 | [**Blender MCP**](https://github.com/cavi-ai/blender-mcp) | Local-first MCP tools for Blender scene inspection, mesh editing, previews and game asset export. | `uv tool install cavi-blender-mcp` · [Install guide](https://cavi-ai.xyz/products/blender-mcp/) |
 | [**Premiere MCP**](https://github.com/cavi-ai/premiere-mcp) | 42 typed tools for Premiere Pro on macOS that cut a clip list into a ProRes 422 HQ master. | `uv tool install cavi-premiere-mcp` · [Install guide](https://cavi-ai.xyz/products/premiere-mcp/) |
 | [**After Effects MCP**](https://github.com/cavi-ai/after-effects-mcp) | 45 tools for headless After Effects on macOS, with aerender renders checked frame by frame. | `uv tool install cavi-after-effects-mcp` · [Install guide](https://cavi-ai.xyz/products/after-effects-mcp/) |
+| [**Character Animator MCP**](https://github.com/cavi-ai/character-animator-mcp) | Local-first MCP server for Adobe Character Animator, with prepared project copies and verified exports. | `uv tool install cavi-character-animator-mcp` · [Install guide](https://cavi-ai.xyz/products/character-animator-mcp/) |
 | [**Godot MCP**](https://github.com/cavi-ai/godot-mcp) | Inspect GLB models in Godot, review materials and animation poses, and explore assets in an interactive 3D viewer. | `uv tool install cavi-godot-mcp` · [Install guide](https://cavi-ai.xyz/products/godot-mcp/) |
 | [**Ableton MCP**](https://github.com/cavi-ai/ableton-mcp) | Local-first Ableton Live control for MCP clients, with every change to the Set planned first and confirmed once. | `npm install -g @cavi-ai/ableton-mcp` · [Install guide](https://cavi-ai.xyz/products/ableton-mcp/) |
-| [**Adobe MCP**](https://github.com/cavi-ai/adobe-mcp) | MCP tools for Photoshop, Illustrator, Animate, Character Animator and Dimension on macOS. | `uv tool install cavi-adobe-mcp` · [Install guide](https://cavi-ai.xyz/products/adobe-mcp/) |
-| [**Character Animator MCP**](https://github.com/cavi-ai/character-animator-mcp) | Local-first MCP server for Adobe Character Animator, with prepared project copies and verified exports. | `uv tool install cavi-character-animator-mcp` · [Install guide](https://cavi-ai.xyz/products/character-animator-mcp/) |
+| [**Adobe MCP**](https://github.com/cavi-ai/adobe-mcp) | MCP servers for Photoshop, Illustrator, Animate and Dimension on macOS. | `uv tool install cavi-adobe-mcp` · [Install guide](https://cavi-ai.xyz/products/adobe-mcp/) |
 
 ### Browser automation
 
 | Project | What it does | Install |
 | :-- | :-- | :-- |
-| [**Bobby Browser**](https://github.com/cavi-ai/bobby-browser) | Alpha. Capability-scoped browser automation across SDK, MCP, and authenticated CDP surfaces. | `brew install cavi-ai/tap/bobby-browser` · [Install guide](https://cavi-ai.xyz/products/bobby-browser/) |
+| [**Bobby Browser**](https://github.com/cavi-ai/bobby-browser) | Alpha. Fills forms in Firefox or Chromium over MCP, HTTP or CDP, verifies the result and returns evidence per command. | `brew install cavi-ai/tap/bobby-browser` · [Install guide](https://cavi-ai.xyz/products/bobby-browser/) |
 
 ### Obsidian
 
 | Project | What it does | Install |
 | :-- | :-- | :-- |
-| [**Companion for Claude**](https://github.com/cavi-ai/claude-obsidian) | In-vault companion experience for Obsidian-powered knowledge and agent continuity. | [Install guide](https://cavi-ai.xyz/products/companion-for-claude/) |
+| [**Companion for Claude**](https://github.com/cavi-ai/claude-obsidian) | Claude chat in Obsidian that reads your notes, proposes edits you accept hunk by hunk and writes Canvas files. | [Install guide](https://cavi-ai.xyz/products/companion-for-claude/) |
 | [**Obsidian Agent**](https://github.com/cavi-ai/obsidian-agent) | Portable, CLI-powered Obsidian workflows packaged for Claude, Codex, Gemini, OpenCode, and AgentSkills. | `/plugin marketplace add cavi-ai/obsidian-agent` · [Install guide](https://cavi-ai.xyz/products/obsidian-agent/) |
 
 ### Local models
@@ -85,7 +85,7 @@ Keep research in [Obsidian](https://github.com/cavi-ai/companion-for-claude), bu
 | :-- | :-- | :-- |
 | [**API Client**](https://github.com/cavi-ai/cavi-api-client) | Typed HTTP, WebSocket, and SSE surfaces for compatible agent runtimes, with versioned reference documentation. | `npm install @cavi-ai/api-client` · [Install guide](https://cavi-ai.xyz/products/api-client/) |
 | [**MCP Core**](https://github.com/cavi-ai/mcp-core) | Build Python MCP servers with typed results, compact schemas and structured failures. | `uv add cavi-mcp-core` · [Install guide](https://cavi-ai.xyz/products/mcp-core/) |
-| [**Agent Sessions**](https://github.com/cavi-ai/agent-sessions) | Specialized workers, queued handoffs and leaner startup context for complex agent workflows. | `uv tool install git+https://github.com/cavi-ai/agent-sessions.git` · [Install guide](https://cavi-ai.xyz/products/agent-sessions/) |
+| [**Agent Sessions**](https://github.com/cavi-ai/agent-sessions) | Codex, Claude Code and Antigravity sessions on one machine find peers, queue briefs and claim work through one CLI. | `uv tool install git+https://github.com/cavi-ai/agent-sessions.git` · [Install guide](https://cavi-ai.xyz/products/agent-sessions/) |
 
 ### Host plugins
 
