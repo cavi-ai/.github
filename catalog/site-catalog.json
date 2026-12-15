@@ -45,7 +45,7 @@
       "license": "MIT",
       "install": "brew install cavi-ai/tap/bobby-browser",
       "page": "https://cavi-ai.xyz/products/bobby-browser/",
-      "repository": "https://github.com/cavi-ai/bobby-browser",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/bobby-browser",
       "docs": "https://cavi-ai.xyz/docs/bobby-browser/",
       "releases": "https://github.com/cavi-ai/bobby-browser/releases",
       "platforms": [
@@ -105,7 +105,7 @@
       "license": "MIT",
       "install": null,
       "page": "https://cavi-ai.xyz/products/secure-agent/",
-      "repository": "https://github.com/cavi-ai/secure-agent",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/secure-agent",
       "docs": "https://cavi-ai.xyz/docs/secure-agent/",
       "releases": "https://github.com/cavi-ai/secure-agent/releases",
       "platforms": [
@@ -158,7 +158,7 @@
       "license": "MIT",
       "install": "uv tool install cavi-substance-mcp",
       "page": "https://cavi-ai.xyz/products/substance-mcp/",
-      "repository": "https://github.com/cavi-ai/substance-mcp",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/substance-mcp",
       "docs": "https://cavi-ai.xyz/docs/substance-mcp/",
       "releases": "https://github.com/cavi-ai/substance-mcp/releases",
       "platforms": [
@@ -186,7 +186,7 @@
       "license": "MIT",
       "install": "uv tool install cavi-blender-mcp",
       "page": "https://cavi-ai.xyz/products/blender-mcp/",
-      "repository": "https://github.com/cavi-ai/blender-mcp",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/blender-mcp",
       "docs": "https://cavi-ai.xyz/docs/blender-mcp/",
       "releases": "https://github.com/cavi-ai/blender-mcp/releases",
       "platforms": [
@@ -215,7 +215,7 @@
       "license": "MIT",
       "install": "uv tool install cavi-premiere-mcp",
       "page": "https://cavi-ai.xyz/products/premiere-mcp/",
-      "repository": "https://github.com/cavi-ai/premiere-mcp",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/premiere-mcp",
       "docs": null,
       "releases": "https://github.com/cavi-ai/premiere-mcp/releases",
       "platforms": [
@@ -246,7 +246,7 @@
       "license": "MIT",
       "install": "uv tool install cavi-after-effects-mcp",
       "page": "https://cavi-ai.xyz/products/after-effects-mcp/",
-      "repository": "https://github.com/cavi-ai/after-effects-mcp",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/after-effects-mcp",
       "docs": null,
       "releases": "https://github.com/cavi-ai/after-effects-mcp/releases",
       "platforms": [
@@ -277,7 +277,7 @@
       "license": "MIT",
       "install": "uv tool install cavi-godot-mcp",
       "page": "https://cavi-ai.xyz/products/godot-mcp/",
-      "repository": "https://github.com/cavi-ai/godot-mcp",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/godot-mcp",
       "docs": null,
       "releases": "https://github.com/cavi-ai/godot-mcp/releases",
       "platforms": [
@@ -309,7 +309,7 @@
       "license": "MIT",
       "install": "npm install -g @cavi-ai/ableton-mcp",
       "page": "https://cavi-ai.xyz/products/ableton-mcp/",
-      "repository": "https://github.com/cavi-ai/ableton-mcp",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/ableton-mcp",
       "docs": "https://cavi-ai.xyz/docs/ableton-mcp/",
       "releases": "https://github.com/cavi-ai/ableton-mcp/releases",
       "platforms": [
@@ -337,7 +337,7 @@
       "license": "MIT",
       "install": "uv tool install cavi-adobe-mcp",
       "page": "https://cavi-ai.xyz/products/adobe-mcp/",
-      "repository": "https://github.com/cavi-ai/adobe-mcp",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/adobe-mcp",
       "docs": null,
       "releases": "https://github.com/cavi-ai/adobe-mcp/releases",
       "platforms": [
@@ -365,7 +365,7 @@
       "license": "MIT",
       "install": "uv tool install cavi-character-animator-mcp",
       "page": "https://cavi-ai.xyz/products/character-animator-mcp/",
-      "repository": "https://github.com/cavi-ai/character-animator-mcp",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/character-animator-mcp",
       "docs": "https://cavi-ai.xyz/docs/character-animator-mcp/",
       "releases": "https://github.com/cavi-ai/character-animator-mcp/releases",
       "platforms": [
@@ -390,7 +390,7 @@
       "license": "MIT",
       "install": "/plugin marketplace add cavi-ai/obsidian-agent",
       "page": "https://cavi-ai.xyz/products/obsidian-agent/",
-      "repository": "https://github.com/cavi-ai/obsidian-agent",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/obsidian-agent",
       "docs": "https://cavi-ai.xyz/docs/obsidian-agent/",
       "releases": "https://github.com/cavi-ai/obsidian-agent/releases",
       "platforms": [
@@ -419,7 +419,7 @@
       "license": "MIT",
       "install": null,
       "page": "https://cavi-ai.xyz/products/mlx-agent/",
-      "repository": "https://github.com/cavi-ai/mlx-agent",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/mlx-agent",
       "docs": "https://cavi-ai.xyz/docs/mlx-agent/",
       "releases": "https://github.com/cavi-ai/mlx-agent/releases",
       "platforms": [
@@ -453,7 +453,7 @@
       "license": "MIT",
       "install": "brew install cavi-ai/tap/mcpeval",
       "page": "https://cavi-ai.xyz/products/mcp-eval/",
-      "repository": "https://github.com/cavi-ai/mcp-eval",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/mcp-eval",
       "docs": "https://cavi-ai.xyz/docs/mcp-eval/",
       "releases": "https://github.com/cavi-ai/mcp-eval/releases",
       "platforms": [
@@ -482,7 +482,7 @@
       "license": "MIT",
       "install": "npm install @cavi-ai/api-client",
       "page": "https://cavi-ai.xyz/products/api-client/",
-      "repository": "https://github.com/cavi-ai/cavi-api-client",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/cavi-api-client",
       "docs": "https://cavi-ai.xyz/docs/api-client/",
       "releases": "https://github.com/cavi-ai/cavi-api-client/releases",
       "platforms": [],
@@ -506,7 +506,7 @@
       "license": "MIT",
       "install": "uv add cavi-mcp-core",
       "page": "https://cavi-ai.xyz/products/mcp-core/",
-      "repository": "https://github.com/cavi-ai/mcp-core",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/mcp-core",
       "docs": null,
       "releases": "https://github.com/cavi-ai/mcp-core/releases",
       "platforms": [],
@@ -530,9 +530,9 @@
       "version": "v0.2.0",
       "releasedAt": "2026-11-16",
       "license": "MIT",
-      "install": "uv tool install git+https://github.com/cavi-ai/agent-sessions.git",
+      "install": "uv tool install git+https://git.cavi-ai.xyz/cavi-ai/agent-sessions.git",
       "page": "https://cavi-ai.xyz/products/agent-sessions/",
-      "repository": "https://github.com/cavi-ai/agent-sessions",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/agent-sessions",
       "docs": "https://cavi-ai.xyz/docs/agent-sessions/",
       "releases": "https://github.com/cavi-ai/agent-sessions/releases",
       "platforms": [
@@ -562,7 +562,7 @@
       "license": null,
       "install": "claude plugin marketplace add cavi-ai/plugins",
       "page": "https://cavi-ai.xyz/products/plugins/",
-      "repository": "https://github.com/cavi-ai/plugins",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/plugins",
       "docs": null,
       "releases": null,
       "platforms": [],
@@ -611,7 +611,7 @@
       "license": "MIT",
       "install": "/plugin install loop-killer@cavi-ai",
       "page": "https://cavi-ai.xyz/products/loop-killer/",
-      "repository": "https://github.com/cavi-ai/loop-killer",
+      "repository": "https://git.cavi-ai.xyz/cavi-ai/loop-killer",
       "docs": "https://cavi-ai.xyz/docs/loop-killer/",
       "releases": "https://github.com/cavi-ai/loop-killer/releases",
       "platforms": [
