@@ -12,7 +12,7 @@ const block = (name) => readme.split(`<!-- catalog:${name}`)[1]?.split(`<!-- /ca
 
 test("links the public resources near the top", () => {
   const intro = readme.split("## ")[0];
-  for (const url of ["https://cavi-ai.xyz/docs", "https://huggingface.co/cavi-ai", "https://github.com/cavi-ai/homebrew-tap", "https://github.com/cavi-ai?tab=repositories"]) {
+  for (const url of ["https://cavi-ai.xyz/docs", "https://huggingface.co/cavi-ai", "https://git.cavi-ai.xyz/cavi-ai/homebrew-tap", "https://github.com/cavi-ai?tab=repositories"]) {
     assert.ok(intro.includes(`href="${url}"`), `missing resource ${url}`);
   }
 });
@@ -99,8 +99,8 @@ test("marks products without a published release as Preview", () => {
 });
 
 test("links the live release download count and update time to their snapshot", () => {
-  const snapshot = "https://github.com/cavi-ai/.github/blob/main/metrics/release-downloads.json";
-  const source = "https://raw.githubusercontent.com/cavi-ai/.github/main/metrics/release-downloads.json";
+  const snapshot = "https://git.cavi-ai.xyz/cavi-ai/.github/src/branch/main/metrics/release-downloads.json";
+  const source = "https://git.cavi-ai.xyz/cavi-ai/.github/raw/branch/main/metrics/release-downloads.json";
   const badgesByQuery = [...readme.matchAll(/<a href="([^"]+)"[^>]*><img src="([^"]+)"[^>]*><\/a>/g)]
     .filter(([, href]) => href === snapshot)
     .map(([, , src]) => {
