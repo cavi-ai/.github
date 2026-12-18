@@ -37,15 +37,15 @@
       "name": "Bobby Browser",
       "kind": "Browser runtime",
       "category": "browser-automation",
-      "summary": "Capability-scoped browser automation across SDK, MCP, and authenticated CDP surfaces.",
+      "summary": "Fills forms in Firefox or Chromium over MCP, HTTP or CDP, verifies the result and returns evidence per command.",
       "description": "Run multi-principal browser automation through explicit capabilities, idempotency, evidence, checkpoints, and authenticated control surfaces.",
       "status": "Alpha",
-      "version": "v0.26.0",
-      "releasedAt": "2026-11-17",
+      "version": "v0.28.0",
+      "releasedAt": "2026-11-23",
       "license": "MIT",
       "install": "brew install cavi-ai/tap/bobby-browser",
       "page": "https://cavi-ai.xyz/products/bobby-browser/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/bobby-browser",
+      "repository": "https://github.com/cavi-ai/bobby-browser",
       "docs": "https://cavi-ai.xyz/docs/bobby-browser/",
       "releases": "https://github.com/cavi-ai/bobby-browser/releases",
       "platforms": [
@@ -69,7 +69,7 @@
       "name": "Companion for Claude",
       "kind": "Obsidian plugin",
       "category": "obsidian",
-      "summary": "In-vault companion experience for Obsidian-powered knowledge and agent continuity.",
+      "summary": "Claude chat in Obsidian that reads your notes, proposes edits you accept hunk by hunk and writes Canvas files.",
       "description": "Use a local vault workflow to keep notes, context, and handoffs synchronized while working in Claude Code.",
       "status": null,
       "version": "v0.51.0",
@@ -100,12 +100,12 @@
       "summary": "Local agent session monitoring and optional guards for file access and secret leaks.",
       "description": "Track agent sessions, file activity, network destinations, and model-call costs through a macOS app, local console, daemon, and harness hooks.",
       "status": null,
-      "version": "v1.5.4",
-      "releasedAt": "2026-11-07",
+      "version": "v1.7.0",
+      "releasedAt": "2026-11-22",
       "license": "MIT",
       "install": null,
       "page": "https://cavi-ai.xyz/products/secure-agent/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/secure-agent",
+      "repository": "https://github.com/cavi-ai/secure-agent",
       "docs": "https://cavi-ai.xyz/docs/secure-agent/",
       "releases": "https://github.com/cavi-ai/secure-agent/releases",
       "platforms": [
@@ -127,8 +127,8 @@
       "summary": "Native macOS app for converting, verifying, serving and comparing local MLX models.",
       "description": "Find a model, convert it to MLX, verify it, serve it on a loopback port, compare it against alternatives and wire it into your coding tools, with every operation running through mlx-agent.",
       "status": null,
-      "version": "v0.10.0",
-      "releasedAt": "2026-11-16",
+      "version": "v0.11.0",
+      "releasedAt": "2026-11-18",
       "license": "MIT",
       "install": null,
       "page": "https://cavi-ai.xyz/products/mlx-workbench/",
@@ -153,12 +153,12 @@
       "summary": "Local-first MCP servers for Adobe Substance 3D Painter, Designer and Sampler, with SHA-256 receipts across all three.",
       "description": "Three stdio MCP servers: Painter over its loopback remote-scripting API with leased edits, Designer through its command-line cooker, renderer and baker, and Sampler through one-shot launches and batch jobs that export for Unreal, Unity and Blender. Every file-producing call writes a manifest with SHA-256 hashes that verifies and chains across the apps.",
       "status": null,
-      "version": "v0.13.0",
-      "releasedAt": "2026-11-09",
+      "version": "v0.15.0",
+      "releasedAt": "2026-11-22",
       "license": "MIT",
       "install": "uv tool install cavi-substance-mcp",
       "page": "https://cavi-ai.xyz/products/substance-mcp/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/substance-mcp",
+      "repository": "https://github.com/cavi-ai/substance-mcp",
       "docs": "https://cavi-ai.xyz/docs/substance-mcp/",
       "releases": "https://github.com/cavi-ai/substance-mcp/releases",
       "platforms": [
@@ -169,8 +169,8 @@
       ],
       "requirements": [],
       "image": {
-        "src": "https://cavi-ai.xyz/media/products/substance-poster.jpg",
-        "alt": "A utility case rendered in Blender from Painter exports at two roughness values"
+        "src": "https://cavi-ai.xyz/media/products/substance-hero.jpg",
+        "alt": "A dragon in a velvet coat inspects fabric swatches: Give imagination a surface"
       }
     },
     {
@@ -181,12 +181,12 @@
       "summary": "Local-first MCP tools for Blender scene inspection, mesh editing, previews and game asset export.",
       "description": "A stdio MCP server sends every operation to a bridge on Blender's main thread that binds to loopback and requires a session token: inspect scenes and meshes, edit objects and materials, bake maps, rig and animate, build terrain, render previews, and export FBX, GLB or USD assets for game engines.",
       "status": null,
-      "version": "v0.57.0",
-      "releasedAt": "2026-11-09",
+      "version": "v0.60.0",
+      "releasedAt": "2026-11-22",
       "license": "MIT",
       "install": "uv tool install cavi-blender-mcp",
       "page": "https://cavi-ai.xyz/products/blender-mcp/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/blender-mcp",
+      "repository": "https://github.com/cavi-ai/blender-mcp",
       "docs": "https://cavi-ai.xyz/docs/blender-mcp/",
       "releases": "https://github.com/cavi-ai/blender-mcp/releases",
       "platforms": [
@@ -198,8 +198,8 @@
       ],
       "requirements": [],
       "image": {
-        "src": "https://cavi-ai.xyz/media/products/blender-poster.jpg",
-        "alt": "A utility case in Blender with its two assigned material names and nine mesh objects"
+        "src": "https://cavi-ai.xyz/media/products/blender-hero.jpg",
+        "alt": "A mole fits armor on a llama in roller skates: Big ideas. Still editable"
       }
     },
     {
@@ -215,7 +215,7 @@
       "license": "MIT",
       "install": "uv tool install cavi-premiere-mcp",
       "page": "https://cavi-ai.xyz/products/premiere-mcp/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/premiere-mcp",
+      "repository": "https://github.com/cavi-ai/premiere-mcp",
       "docs": null,
       "releases": "https://github.com/cavi-ai/premiere-mcp/releases",
       "platforms": [
@@ -229,8 +229,8 @@
         "Python 3.15+"
       ],
       "image": {
-        "src": "https://cavi-ai.xyz/media/products/premiere-cut.jpg",
-        "alt": "Four stills exported by Premiere Pro from a cut with cross dissolves"
+        "src": "https://cavi-ai.xyz/media/products/premiere-hero.jpg",
+        "alt": "A penguin editor holds a film strip: You call the shots"
       }
     },
     {
@@ -246,7 +246,7 @@
       "license": "MIT",
       "install": "uv tool install cavi-after-effects-mcp",
       "page": "https://cavi-ai.xyz/products/after-effects-mcp/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/after-effects-mcp",
+      "repository": "https://github.com/cavi-ai/after-effects-mcp",
       "docs": null,
       "releases": "https://github.com/cavi-ai/after-effects-mcp/releases",
       "platforms": [
@@ -260,8 +260,36 @@
         "Python 3.15+"
       ],
       "image": {
-        "src": "https://cavi-ai.xyz/media/products/ae-title.jpg",
-        "alt": "A lower third rendered by headless After Effects over a server aisle shot"
+        "src": "https://cavi-ai.xyz/media/products/after-effects-hero.jpg",
+        "alt": "A red panda conductor raises a glowing ampersand: Make an entrance"
+      }
+    },
+    {
+      "slug": "character-animator-mcp",
+      "name": "Character Animator MCP",
+      "kind": "MCP server",
+      "category": "creative-apps",
+      "summary": "Local-first MCP server for Adobe Character Animator, with prepared project copies and verified exports.",
+      "description": "One stdio MCP server with 14 tools: inspect and capture the app, prepare and open project copies, import media, run scene actions, export scenes and ingest the results. Every operation works on a copy the server owns and reports an explicit outcome.",
+      "status": null,
+      "version": "v0.2.0",
+      "releasedAt": "2026-11-21",
+      "license": "MIT",
+      "install": "uv tool install cavi-character-animator-mcp",
+      "page": "https://cavi-ai.xyz/products/character-animator-mcp/",
+      "repository": "https://github.com/cavi-ai/character-animator-mcp",
+      "docs": "https://cavi-ai.xyz/docs/character-animator-mcp/",
+      "releases": "https://github.com/cavi-ai/character-animator-mcp/releases",
+      "platforms": [
+        "macOS"
+      ],
+      "hosts": [
+        "MCP"
+      ],
+      "requirements": [],
+      "image": {
+        "src": "https://cavi-ai.xyz/media/products/character-animator-hero.jpg",
+        "alt": "A mouse records a take while an alligator puppet sings: From voice track to first take"
       }
     },
     {
@@ -277,7 +305,7 @@
       "license": "MIT",
       "install": "uv tool install cavi-godot-mcp",
       "page": "https://cavi-ai.xyz/products/godot-mcp/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/godot-mcp",
+      "repository": "https://github.com/cavi-ai/godot-mcp",
       "docs": null,
       "releases": "https://github.com/cavi-ai/godot-mcp/releases",
       "platforms": [
@@ -309,7 +337,7 @@
       "license": "MIT",
       "install": "npm install -g @cavi-ai/ableton-mcp",
       "page": "https://cavi-ai.xyz/products/ableton-mcp/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/ableton-mcp",
+      "repository": "https://github.com/cavi-ai/ableton-mcp",
       "docs": "https://cavi-ai.xyz/docs/ableton-mcp/",
       "releases": "https://github.com/cavi-ai/ableton-mcp/releases",
       "platforms": [
@@ -327,18 +355,18 @@
     {
       "slug": "adobe-mcp",
       "name": "Adobe MCP",
-      "kind": "MCP server",
+      "kind": "MCP servers",
       "category": "creative-apps",
-      "summary": "MCP tools for Photoshop, Illustrator, Animate, Character Animator and Dimension on macOS.",
-      "description": "MCP tools for Photoshop, Illustrator, Animate, Character Animator and Dimension on macOS, working on documents the workspace owns.",
+      "summary": "MCP servers for Photoshop, Illustrator, Animate and Dimension on macOS.",
+      "description": "MCP servers for Photoshop, Illustrator, Animate and Dimension on macOS, working on copies the workspace owns.",
       "status": null,
-      "version": null,
-      "releasedAt": null,
+      "version": "v0.6.0",
+      "releasedAt": "2026-11-21",
       "license": "MIT",
       "install": "uv tool install cavi-adobe-mcp",
       "page": "https://cavi-ai.xyz/products/adobe-mcp/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/adobe-mcp",
-      "docs": null,
+      "repository": "https://github.com/cavi-ai/adobe-mcp",
+      "docs": "https://cavi-ai.xyz/docs/adobe-mcp/",
       "releases": "https://github.com/cavi-ai/adobe-mcp/releases",
       "platforms": [
         "macOS"
@@ -353,31 +381,6 @@
       }
     },
     {
-      "slug": "character-animator-mcp",
-      "name": "Character Animator MCP",
-      "kind": "MCP server",
-      "category": "creative-apps",
-      "summary": "Local-first MCP server for Adobe Character Animator, with prepared project copies and verified exports.",
-      "description": "One stdio MCP server with 14 tools: inspect and capture the app, prepare and open project copies, import media, run scene actions, export scenes and ingest the results. Every operation works on a copy the server owns and reports an explicit outcome.",
-      "status": null,
-      "version": "v0.1.0",
-      "releasedAt": "2026-11-20",
-      "license": "MIT",
-      "install": "uv tool install cavi-character-animator-mcp",
-      "page": "https://cavi-ai.xyz/products/character-animator-mcp/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/character-animator-mcp",
-      "docs": "https://cavi-ai.xyz/docs/character-animator-mcp/",
-      "releases": "https://github.com/cavi-ai/character-animator-mcp/releases",
-      "platforms": [
-        "macOS"
-      ],
-      "hosts": [
-        "MCP"
-      ],
-      "requirements": [],
-      "image": null
-    },
-    {
       "slug": "obsidian-agent",
       "name": "Obsidian Agent",
       "kind": "Obsidian plugin",
@@ -385,12 +388,12 @@
       "summary": "Portable, CLI-powered Obsidian workflows packaged for Claude, Codex, Gemini, OpenCode, and AgentSkills.",
       "description": "One canonical Obsidian capability registry that reaches Claude, Codex, Gemini, OpenCode, and AgentSkills through the official Obsidian CLI, independent of Companion for Claude.",
       "status": null,
-      "version": "v0.1.0",
-      "releasedAt": "2026-07-29",
+      "version": "v0.3.0",
+      "releasedAt": "2026-11-23",
       "license": "MIT",
       "install": "/plugin marketplace add cavi-ai/obsidian-agent",
       "page": "https://cavi-ai.xyz/products/obsidian-agent/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/obsidian-agent",
+      "repository": "https://github.com/cavi-ai/obsidian-agent",
       "docs": "https://cavi-ai.xyz/docs/obsidian-agent/",
       "releases": "https://github.com/cavi-ai/obsidian-agent/releases",
       "platforms": [
@@ -414,12 +417,12 @@
       "summary": "Discover, adopt, and safely wire local MLX models on Apple Silicon.",
       "description": "Discover, adopt, and safely wire local MLX models.",
       "status": null,
-      "version": "v0.13.0",
-      "releasedAt": "2026-11-16",
+      "version": "v0.16.0",
+      "releasedAt": "2026-11-23",
       "license": "MIT",
       "install": null,
       "page": "https://cavi-ai.xyz/products/mlx-agent/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/mlx-agent",
+      "repository": "https://github.com/cavi-ai/mlx-agent",
       "docs": "https://cavi-ai.xyz/docs/mlx-agent/",
       "releases": "https://github.com/cavi-ai/mlx-agent/releases",
       "platforms": [
@@ -428,6 +431,7 @@
       "hosts": [
         "Claude Code",
         "Codex",
+        "Gemini",
         "OpenCode",
         "AgentSkills",
         "agy",
@@ -448,12 +452,12 @@
       "summary": "Measure the operational cost MCP servers impose on agents and turn repeated friction into queryable findings.",
       "description": "Proxy stdio or Streamable HTTP MCP traffic, index sanitized records, promote recurring failures, and run deterministic probes across five headline evaluation dimensions.",
       "status": null,
-      "version": "v0.8.0",
-      "releasedAt": "2026-10-20",
+      "version": "v0.9.1",
+      "releasedAt": "2026-11-23",
       "license": "MIT",
       "install": "brew install cavi-ai/tap/mcpeval",
       "page": "https://cavi-ai.xyz/products/mcp-eval/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/mcp-eval",
+      "repository": "https://github.com/cavi-ai/mcp-eval",
       "docs": "https://cavi-ai.xyz/docs/mcp-eval/",
       "releases": "https://github.com/cavi-ai/mcp-eval/releases",
       "platforms": [
@@ -482,7 +486,7 @@
       "license": "MIT",
       "install": "npm install @cavi-ai/api-client",
       "page": "https://cavi-ai.xyz/products/api-client/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/cavi-api-client",
+      "repository": "https://github.com/cavi-ai/cavi-api-client",
       "docs": "https://cavi-ai.xyz/docs/api-client/",
       "releases": "https://github.com/cavi-ai/cavi-api-client/releases",
       "platforms": [],
@@ -506,7 +510,7 @@
       "license": "MIT",
       "install": "uv add cavi-mcp-core",
       "page": "https://cavi-ai.xyz/products/mcp-core/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/mcp-core",
+      "repository": "https://github.com/cavi-ai/mcp-core",
       "docs": null,
       "releases": "https://github.com/cavi-ai/mcp-core/releases",
       "platforms": [],
@@ -524,15 +528,15 @@
       "name": "Agent Sessions",
       "kind": "Python CLI",
       "category": "build-integrations",
-      "summary": "Specialized workers, queued handoffs and leaner startup context for complex agent workflows.",
+      "summary": "Codex, Claude Code and Antigravity sessions on one machine find peers, queue briefs and claim work through one CLI.",
       "description": "Discover recent sessions and their checkouts, exchange and claim messages through a local queue, keep partner relationships, and pin native configuration for worker launch and resume.",
       "status": null,
-      "version": "v0.2.0",
-      "releasedAt": "2026-11-16",
+      "version": "v0.5.0",
+      "releasedAt": "2026-12-01",
       "license": "MIT",
-      "install": "uv tool install git+https://git.cavi-ai.xyz/cavi-ai/agent-sessions.git",
+      "install": "uv tool install git+https://github.com/cavi-ai/agent-sessions.git",
       "page": "https://cavi-ai.xyz/products/agent-sessions/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/agent-sessions",
+      "repository": "https://github.com/cavi-ai/agent-sessions",
       "docs": "https://cavi-ai.xyz/docs/agent-sessions/",
       "releases": "https://github.com/cavi-ai/agent-sessions/releases",
       "platforms": [
@@ -562,7 +566,7 @@
       "license": null,
       "install": "claude plugin marketplace add cavi-ai/plugins",
       "page": "https://cavi-ai.xyz/products/plugins/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/plugins",
+      "repository": "https://github.com/cavi-ai/plugins",
       "docs": null,
       "releases": null,
       "platforms": [],
@@ -606,12 +610,12 @@
       "summary": "Claude Code plugin that ends stop-hook re-prompt loops by clearing the active goal.",
       "description": "When a stop hook keeps re-prompting a session and the replies make no tool calls, Loop Killer clears the active goal after 3 similar replies or 6 replies of any kind, and adds a notice naming the rule that fired.",
       "status": null,
-      "version": "v0.2.0",
-      "releasedAt": "2026-10-31",
+      "version": "v0.2.2",
+      "releasedAt": "2026-11-18",
       "license": "MIT",
       "install": "/plugin install loop-killer@cavi-ai",
       "page": "https://cavi-ai.xyz/products/loop-killer/",
-      "repository": "https://git.cavi-ai.xyz/cavi-ai/loop-killer",
+      "repository": "https://github.com/cavi-ai/loop-killer",
       "docs": "https://cavi-ai.xyz/docs/loop-killer/",
       "releases": "https://github.com/cavi-ai/loop-killer/releases",
       "platforms": [
