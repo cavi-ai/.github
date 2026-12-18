@@ -56,20 +56,20 @@ Keep research in [Obsidian](https://github.com/cavi-ai/companion-for-claude), bu
 
 | Project | What it does | Install |
 | :-- | :-- | :-- |
-| [**Bobby Browser**](https://github.com/cavi-ai/bobby-browser) | Alpha. Fills forms in Firefox or Chromium over MCP, HTTP or CDP, verifies the result and returns evidence per command. | `brew install cavi-ai/tap/bobby-browser` · [Install guide](https://cavi-ai.xyz/products/bobby-browser/) |
+| [**Bobby Browser**](https://github.com/cavi-ai/bobby-browser) | Alpha. Fills forms in Firefox or Chromium over MCP, HTTP or CDP, verifies the result and returns evidence per command. | `curl -fsSL https://cavi-ai.xyz/downloads/bobby-browser/install.sh \| bash` · [Install guide](https://cavi-ai.xyz/products/bobby-browser/) |
 
 ### Obsidian
 
 | Project | What it does | Install |
 | :-- | :-- | :-- |
-| [**Companion for Claude**](https://github.com/cavi-ai/claude-obsidian) | Claude chat in Obsidian that reads your notes, proposes edits you accept hunk by hunk and writes Canvas files. | [Install guide](https://cavi-ai.xyz/products/companion-for-claude/) |
-| [**Obsidian Agent**](https://github.com/cavi-ai/obsidian-agent) | Portable, CLI-powered Obsidian workflows packaged for Claude, Codex, Gemini, OpenCode, and AgentSkills. | `/plugin marketplace add cavi-ai/obsidian-agent` · [Install guide](https://cavi-ai.xyz/products/obsidian-agent/) |
+| [**Companion for Claude**](https://github.com/cavi-ai/companion-for-claude) | Claude chat in Obsidian that reads your notes, proposes edits you accept hunk by hunk and writes Canvas files. | [Install guide](https://cavi-ai.xyz/products/companion-for-claude/) |
+| [**Obsidian Agent**](https://github.com/cavi-ai/obsidian-agent) | Portable, CLI-powered Obsidian workflows packaged for Claude, Codex, Gemini, OpenCode, and AgentSkills. | `claude plugin marketplace add https://cavi-ai.xyz/git/plugins.git && claude plugin install obsidian-agent@cavi-ai` · [Install guide](https://cavi-ai.xyz/products/obsidian-agent/) |
 
 ### Local models
 
 | Project | What it does | Install |
 | :-- | :-- | :-- |
-| [**MLX Workbench**](https://github.com/cavi-ai/mlx-workbench) | Native macOS app for converting, verifying, serving and comparing local MLX models. | [Install guide](https://cavi-ai.xyz/products/mlx-workbench/) |
+| [**MLX Workbench**](https://cavi-ai.xyz/products/mlx-workbench/) | Native macOS app for converting, verifying, serving and comparing local MLX models. | [Install guide](https://cavi-ai.xyz/products/mlx-workbench/) |
 | [**MLX Agent**](https://github.com/cavi-ai/mlx-agent) | Discover, adopt, and safely wire local MLX models on Apple Silicon. | [Install guide](https://cavi-ai.xyz/products/mlx-agent/) |
 
 ### Secure and evaluate
@@ -77,7 +77,7 @@ Keep research in [Obsidian](https://github.com/cavi-ai/companion-for-claude), bu
 | Project | What it does | Install |
 | :-- | :-- | :-- |
 | [**Secure Agent**](https://github.com/cavi-ai/secure-agent) | Local agent session monitoring and optional guards for file access and secret leaks. | [Install guide](https://cavi-ai.xyz/products/secure-agent/) |
-| [**MCP Eval**](https://github.com/cavi-ai/mcp-eval) | Measure the operational cost MCP servers impose on agents and turn repeated friction into queryable findings. | `brew install cavi-ai/tap/mcpeval` · [Install guide](https://cavi-ai.xyz/products/mcp-eval/) |
+| [**MCP Eval**](https://github.com/cavi-ai/mcp-eval) | Measure the operational cost MCP servers impose on agents and turn repeated friction into queryable findings. | `cargo install mcpeval` · [Install guide](https://cavi-ai.xyz/products/mcp-eval/) |
 
 ### Build integrations
 
@@ -85,15 +85,14 @@ Keep research in [Obsidian](https://github.com/cavi-ai/companion-for-claude), bu
 | :-- | :-- | :-- |
 | [**API Client**](https://github.com/cavi-ai/cavi-api-client) | Typed HTTP, WebSocket, and SSE surfaces for compatible agent runtimes, with versioned reference documentation. | `npm install @cavi-ai/api-client` · [Install guide](https://cavi-ai.xyz/products/api-client/) |
 | [**MCP Core**](https://github.com/cavi-ai/mcp-core) | Build Python MCP servers with typed results, compact schemas and structured failures. | `uv add cavi-mcp-core` · [Install guide](https://cavi-ai.xyz/products/mcp-core/) |
-| [**Agent Sessions**](https://github.com/cavi-ai/agent-sessions) | Codex, Claude Code and Antigravity sessions on one machine find peers, queue briefs and claim work through one CLI. | `uv tool install git+https://github.com/cavi-ai/agent-sessions.git` · [Install guide](https://cavi-ai.xyz/products/agent-sessions/) |
+| [**Agent Sessions**](https://github.com/cavi-ai/agent-sessions) | Codex, Claude Code and Antigravity sessions on one machine find peers, queue briefs and claim work through one CLI. | [Install guide](https://cavi-ai.xyz/products/agent-sessions/) |
 
 ### Host plugins
 
 | Project | What it does | Install |
 | :-- | :-- | :-- |
-| [**CAVI Plugins**](https://github.com/cavi-ai/plugins) | Preview. One installation catalog for CAVI agent plugins and skills, per host. | `claude plugin marketplace add cavi-ai/plugins` · [Install guide](https://cavi-ai.xyz/products/plugins/) |
-| [**Antigravity**](https://github.com/cavi-ai/openclaw-antigravity) | Connect OpenClaw to Google's Antigravity CLI (agy) as a subscription-backed model provider. | `openclaw plugins install @cavi-ai/antigravity` · [Install guide](https://cavi-ai.xyz/products/antigravity/) |
-| [**Loop Killer**](https://github.com/cavi-ai/loop-killer) | Claude Code plugin that ends stop-hook re-prompt loops by clearing the active goal. | `/plugin install loop-killer@cavi-ai` · [Install guide](https://cavi-ai.xyz/products/loop-killer/) |
+| [**CAVI Plugins**](https://github.com/cavi-ai/plugins) | Preview. One installation catalog for CAVI agent plugins and skills, per host. | `claude plugin marketplace add https://cavi-ai.xyz/git/plugins.git` · [Install guide](https://cavi-ai.xyz/products/plugins/) |
+| [**Loop Killer**](https://github.com/cavi-ai/loop-killer) | Claude Code plugin that ends stop-hook re-prompt loops by clearing the active goal. | `claude plugin marketplace add https://cavi-ai.xyz/git/plugins.git && claude plugin install loop-killer@cavi-ai` · [Install guide](https://cavi-ai.xyz/products/loop-killer/) |
 <!-- /catalog:products -->
 
 </details>
