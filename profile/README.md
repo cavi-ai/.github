@@ -84,7 +84,7 @@ Keep research in [Obsidian](https://github.com/cavi-ai/companion-for-claude), bu
 | Project | What it does | Install |
 | :-- | :-- | :-- |
 | [**API Client**](https://github.com/cavi-ai/cavi-api-client) | Typed HTTP, WebSocket, and SSE surfaces for compatible agent runtimes, with versioned reference documentation. | `npm install @cavi-ai/api-client` · [Install guide](https://cavi-ai.xyz/products/api-client/) |
-| [**MCP Core**](https://github.com/cavi-ai/mcp-core) | Build Python MCP servers with typed results, compact schemas and structured failures. | `uv add cavi-mcp-core` · [Install guide](https://cavi-ai.xyz/products/mcp-core/) |
+| [**MCP Core**](https://github.com/cavi-ai/mcp-core) | Build MCP servers in Python and Node with structured results and optional Agent Skills. | `uv add cavi-mcp-core` · [Install guide](https://cavi-ai.xyz/products/mcp-core/) |
 | [**Agent Sessions**](https://github.com/cavi-ai/agent-sessions) | Codex, Claude Code and Antigravity sessions on one machine find peers, queue briefs and claim work through one CLI. | [Install guide](https://cavi-ai.xyz/products/agent-sessions/) |
 
 ### Host plugins
