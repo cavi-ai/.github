@@ -1,8 +1,8 @@
 {
-  "total": 26313,
-  "totalDisplay": "26,313",
-  "asOf": "2026-12-22T14:09:56+00:00",
-  "asOfDisplay": "Dec 22, 2026 9:09 AM EST",
+  "total": 26437,
+  "totalDisplay": "26,437",
+  "asOf": "2026-12-22T23:12:10+00:00",
+  "asOfDisplay": "Dec 22, 2026 6:12 PM EST",
   "definition": "Downloads of GitHub release assets from public non-fork CAVI repositories, including prereleases, documentation and repeated downloads; excludes drafts and other distribution channels.",
   "repositories": {
     ".github": 0,
@@ -10,17 +10,17 @@
     "adobe-mcp": 17,
     "after-effects-mcp": 13,
     "agent-sessions": 43,
-    "blender-mcp": 36,
+    "blender-mcp": 38,
     "bobby-browser": 614,
-    "cavi-api-client": 45,
+    "cavi-api-client": 53,
     "character-animator-mcp": 13,
     "claude-obsidian": 222,
-    "companion-for-claude": 16016,
-    "godot-mcp": 8,
+    "companion-for-claude": 16037,
+    "godot-mcp": 10,
     "homebrew-tap": 0,
     "loop-killer": 10,
     "mcp-core": 33,
-    "mcp-eval": 8872,
+    "mcp-eval": 8962,
     "mlx-agent": 65,
     "mlx-workbench": 67,
     "obsidian-agent": 20,
@@ -29,6 +29,6 @@
     "plugins": 0,
     "premiere-mcp": 16,
     "secure-agent": 117,
-    "substance-mcp": 48
+    "substance-mcp": 49
   }
 }
