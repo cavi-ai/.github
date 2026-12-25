@@ -1,8 +1,8 @@
 {
-  "total": 26828,
-  "totalDisplay": "26,828",
-  "asOf": "2026-12-25T06:10:17+00:00",
-  "asOfDisplay": "Dec 25, 2026 1:10 AM EST",
+  "total": 26848,
+  "totalDisplay": "26,848",
+  "asOf": "2026-12-25T13:55:07+00:00",
+  "asOfDisplay": "Dec 25, 2026 8:55 AM EST",
   "definition": "Downloads of GitHub release assets from public non-fork CAVI repositories, including prereleases, documentation and repeated downloads; excludes drafts and other distribution channels.",
   "repositories": {
     ".github": 0,
@@ -16,12 +16,12 @@
     "character-animator-mcp": 13,
     "claude-obsidian": 222,
     "clawsquads": 5,
-    "companion-for-claude": 16145,
+    "companion-for-claude": 16155,
     "godot-mcp": 10,
     "homebrew-tap": 0,
     "loop-killer": 10,
     "mcp-core": 33,
-    "mcp-eval": 9182,
+    "mcp-eval": 9190,
     "mlx-agent": 65,
     "mlx-workbench": 67,
     "obsidian-agent": 20,
@@ -29,7 +29,7 @@
     "pipeline": 6,
     "plugins": 0,
     "premiere-mcp": 24,
-    "secure-agent": 148,
+    "secure-agent": 150,
     "substance-mcp": 49
   }
 }
