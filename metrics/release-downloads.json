@@ -1,8 +1,8 @@
 {
-  "total": 27080,
-  "totalDisplay": "27,080",
-  "asOf": "2026-12-27T22:21:27+00:00",
-  "asOfDisplay": "Dec 27, 2026 5:21 PM EST",
+  "total": 27104,
+  "totalDisplay": "27,104",
+  "asOf": "2026-12-28T06:45:01+00:00",
+  "asOfDisplay": "Dec 28, 2026 1:45 AM EST",
   "definition": "Downloads of GitHub release assets from public non-fork CAVI repositories, including prereleases, documentation and repeated downloads; excludes drafts and other distribution channels.",
   "repositories": {
     ".github": 0,
@@ -16,7 +16,7 @@
     "character-animator-mcp": 13,
     "claude-obsidian": 223,
     "clawsquads": 7,
-    "companion-for-claude": 16252,
+    "companion-for-claude": 16276,
     "godot-mcp": 10,
     "homebrew-tap": 0,
     "loop-killer": 10,
