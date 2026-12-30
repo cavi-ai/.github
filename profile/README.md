@@ -92,6 +92,7 @@ Keep research in [Obsidian](https://github.com/cavi-ai/companion-for-claude), bu
 | Project | What it does | Install |
 | :-- | :-- | :-- |
 | [**CAVI Plugins**](https://github.com/cavi-ai/plugins) | Preview. One installation catalog for CAVI agent plugins and skills, per host. | `claude plugin marketplace add https://cavi-ai.xyz/git/plugins.git` · [Install guide](https://cavi-ai.xyz/products/plugins/) |
+| [**ClawSquads**](https://github.com/cavi-ai/clawsquads) | Assign work to OpenClaw teams with scoped tools and approval gates. | [Install guide](https://cavi-ai.xyz/products/clawsquads/) |
 | [**Loop Killer**](https://github.com/cavi-ai/loop-killer) | Claude Code plugin that ends stop-hook re-prompt loops by clearing the active goal. | `claude plugin marketplace add https://cavi-ai.xyz/git/plugins.git && claude plugin install loop-killer@cavi-ai` · [Install guide](https://cavi-ai.xyz/products/loop-killer/) |
 <!-- /catalog:products -->
 
